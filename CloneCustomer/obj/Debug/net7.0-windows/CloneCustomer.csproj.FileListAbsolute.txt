@@ -1,0 +1,7 @@
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.frmCloneCustomer.resources
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.csproj.GenerateResource.cache
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.AssemblyInfoInputs.cache
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.AssemblyInfo.cs
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.csproj.CoreCompileInputs.cache
+C:\Users\lucar\Desktop\Class Stuff\year2\C#\ExStarts\ch15\CloneCustomer\CloneCustomer\obj\Debug\net7.0-windows\CloneCustomer.sourcelink.json
